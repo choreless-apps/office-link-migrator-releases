@@ -33,4 +33,6 @@ Your documents never leave your PC; the only network call is licence activation.
 
 ## Support
 
-office-link-migrator@proton.me
+choreless.apps@outlook.com
+
+Link Migrator is made by Aayush Choudhary for [Choreless](https://choreless.pages.dev/?ref=olm), small Windows tools for office chores.

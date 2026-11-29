@@ -4,8 +4,8 @@ Installers for **Link Migrator for Excel, Word and PowerPoint** (earlier name: O
 Excel, Word and PowerPoint files, flags the broken ones, and rewrites old file-server paths to
 new ones in safe copies.
 
-**Download:** [Microsoft Store](https://apps.microsoft.com/detail/9NS6HLT4ZPGS) (signed, recommended) · [latest installer](https://github.com/office-link-migrator/office-link-migrator-releases/releases/latest)
-· **Website and help:** <https://office-link-migrator.aayush-c2684.workers.dev>
+**Download:** [Microsoft Store](https://apps.microsoft.com/detail/9NS6HLT4ZPGS) (signed, recommended) · [latest installer](https://github.com/choreless-apps/office-link-migrator-releases/releases/latest)
+· **Website and help:** <https://office-link-migrator.choreless.workers.dev>
 
 This repository holds release files only; it contains no source code.
 
@@ -26,10 +26,10 @@ Windows 10 (1809 or later) and Windows 11, 64-bit. No Office or Python needed.
 ## Free and paid
 
 Scanning, reports and previews are free. Applying changes needs a licence. See the
-[website](https://office-link-migrator.aayush-c2684.workers.dev/#pricing).
+[website](https://office-link-migrator.choreless.workers.dev/#pricing).
 
 Your documents never leave your PC; the only network call is licence activation. See the
-[privacy policy](https://office-link-migrator.aayush-c2684.workers.dev/privacy).
+[privacy policy](https://office-link-migrator.choreless.workers.dev/privacy).
 
 ## Support
 

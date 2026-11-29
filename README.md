@@ -1,38 +1,91 @@
-# Link Migrator for Excel, Word and PowerPoint: downloads
+# Link Migrator for Excel, Word and PowerPoint
 
-Installers for **Link Migrator for Excel, Word and PowerPoint** (earlier name: Office Link Migrator), a Windows app that finds every link inside folders of
-Excel, Word and PowerPoint files, flags the broken ones, and rewrites old file-server paths to
-new ones in safe copies.
+**Fix every broken Excel, Word and PowerPoint link after a file server or SharePoint move.**
 
-**Download:** [Microsoft Store](https://apps.microsoft.com/detail/9NS6HLT4ZPGS) (signed, recommended) · [latest installer](https://github.com/choreless-apps/office-link-migrator-releases/releases/latest)
-· **Website and help:** <https://office-link-migrator.choreless.workers.dev>
+Moved a file server or migrated to SharePoint? Every link inside your Office files still points at
+the old place. Link Migrator finds every external link in a folder of documents, shows which ones
+are broken and why, and rewrites old paths to new ones in safe copies. Scanning is free. It runs on
+your PC; your documents are never uploaded.
 
-This repository holds release files only; it contains no source code.
+**[Download from the Microsoft Store](https://apps.microsoft.com/detail/9NS6HLT4ZPGS)** (recommended) ·
+**[Latest installer](https://github.com/choreless-apps/office-link-migrator-releases/releases/latest)** ·
+**[Website and help](https://office-link-migrator.choreless.workers.dev/?ref=github)**
 
-## Install
+This repository holds the installers and release notes. It contains no source code.
 
-1. Download `OfficeLinkMigrator-Setup-<version>.exe` from the latest release.
-2. Optional: check it against `SHA256SUMS.txt` in the same release. In PowerShell:
+## How it works
+
+1. **Scan (free).** Point it at a folder. Get a report of every external link in every file: where
+   it lives, what it points to, and whether the target exists.
+2. **Map.** Enter one table: old location to new location. UNC paths, mapped drives and SharePoint
+   addresses all work. Preview the exact change count per rule and per file.
+3. **Apply.** Corrected copies are written to a separate folder and each one is verified. Swap
+   them in when you are happy.
+
+What it covers:
+
+- `.xlsx`, `.xlsm`, `.docx`, `.docm`, `.pptx` and `.pptm` files, including links hidden in defined
+  names and charts.
+- A check of whether each link's target still exists, with a short timeout so a dead server never
+  hangs the scan.
+- Your originals are not touched by default. An optional in-place mode writes a backup ZIP first.
+- A command line with exit codes, for RMM tools and batch jobs.
+- No Microsoft Office needed: it reads and writes the file formats directly.
+
+Legacy `.xls`, `.doc` and `.ppt` files and password-protected files are listed as skipped and left
+alone.
+
+## Download and install
+
+**Microsoft Store (recommended).** Signed by Microsoft and updates itself:
+[Link Migrator in the Microsoft Store](https://apps.microsoft.com/detail/9NS6HLT4ZPGS).
+
+**Direct installer.** For PCs without the Store:
+
+1. Open the [latest release](https://github.com/choreless-apps/office-link-migrator-releases/releases/latest)
+   and download `OfficeLinkMigrator-Setup-<version>.exe` (the installer keeps this file name).
+2. Optional: check the file against `SHA256SUMS.txt` from the same release. In PowerShell, in the
+   folder where you saved it:
+   ```powershell
+   Get-FileHash .\OfficeLinkMigrator-Setup-*.exe
    ```
-   Get-FileHash .\OfficeLinkMigrator-Setup-0.1.0.exe
-   ```
-3. Run it. It installs for your user only and needs no administrator rights.
+   The hash shown must match the one in `SHA256SUMS.txt`.
+3. Run it. By default it installs for your Windows user only and needs no administrator rights.
 
-The installer is not code-signed yet, so Windows SmartScreen may show "Windows protected your
-PC". Choose **More info**, then **Run anyway**.
+The installer is not code-signed yet, so Windows SmartScreen may say "Windows protected your PC".
+Choose **More info**, then **Run anyway**. The Microsoft Store version does not show this.
 
-Windows 10 (1809 or later) and Windows 11, 64-bit. No Office or Python needed.
+**Upgrade:** run the new installer; it replaces the old version and keeps your licence.
+**Uninstall:** Windows Settings > Apps > Installed apps > Link Migrator > Uninstall.
 
-## Free and paid
+**Requirements:** Windows 10 (version 1809 or later) or Windows 11, 64-bit. No Office or Python
+needed.
 
-Scanning, reports and previews are free. Applying changes needs a licence. See the
-[website](https://office-link-migrator.choreless.workers.dev/#pricing).
+## Price
 
-Your documents never leave your PC; the only network call is licence activation. See the
-[privacy policy](https://office-link-migrator.choreless.workers.dev/privacy).
+- **Free forever:** scanning folders, seeing every result on screen, previewing changes and
+  exporting a report of the first 200 links.
+- **Licence to apply changes:** US$49 one-time (2 PCs), or US$149 a year for technicians.
+  [Pricing on the website](https://office-link-migrator.choreless.workers.dev/?ref=github#pricing).
 
-## Support
+## Privacy
 
-choreless.apps@outlook.com
+Files are processed on your PC and never uploaded. The only internet connection is activating and
+occasionally re-checking the licence.
+[Privacy policy](https://office-link-migrator.choreless.workers.dev/privacy).
 
-Link Migrator is made by Aayush Choudhary for [Choreless](https://choreless.pages.dev/?ref=olm), small Windows tools for office chores.
+## Help and contact
+
+- [Help and FAQ](https://office-link-migrator.choreless.workers.dev/help)
+- Email: **choreless.apps@outlook.com**. Attach the scan report rather than your documents; it is
+  almost always enough to diagnose a problem.
+- [Licence agreement](https://office-link-migrator.choreless.workers.dev/terms) ·
+  [Refund policy](https://office-link-migrator.choreless.workers.dev/refund) ·
+  [Accessibility](https://office-link-migrator.choreless.workers.dev/accessibility)
+
+---
+
+Link Migrator is made by Aayush Choudhary for **[Choreless](https://choreless.pages.dev/?ref=github)**,
+small Windows tools for office chores. © 2026 Aayush Choudhary. Link Migrator is not affiliated
+with Microsoft. Microsoft, Excel, Word, PowerPoint and SharePoint are trademarks of the Microsoft
+group of companies.
